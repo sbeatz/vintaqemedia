@@ -376,8 +376,7 @@
     },
     {
         "timestamp": "2026-11-30T23:30:00+01:00",
-        "event": "Buyer GiveAway",
-        "special": true
+        "event": "Buyer GiveAway"
     },
     {
         "timestamp": "2026-12-01T00:00:00+01:00",
