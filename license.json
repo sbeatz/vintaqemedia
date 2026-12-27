@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updatedAt": "2026-03-27T12:00:00Z",
+  "licenses": {
+    "WNCM-DEMO-0001-REPLACE-ME": {
+      "expiresAt": "2027-06-30T23:59:59Z",
+      "note": "Demo key for local testing — remove or rotate before production"
+    },
+    "WNCM-DEV-SAMPLE-KEY-0002": {
+      "expiresAt": "2028-01-01T00:00:00Z",
+      "note": "Optional second entry; ignored by the app"
+    }
+  }
+}
