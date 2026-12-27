@@ -2,7 +2,7 @@
   "version": 1,
   "updatedAt": "2026-03-27T12:00:00Z",
   "licenses": {
-    "WNCM-DEMO-0001-REPLACE-ME": {
+    "WNCM-DEMO-0001-REPLACE-M1": {
       "expiresAt": "2027-06-30T23:59:59Z",
       "note": "Demo key for local testing — remove or rotate before production"
     },
